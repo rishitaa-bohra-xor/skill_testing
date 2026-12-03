@@ -1,14 +1,15 @@
-def greet(name)
+def greet(name):
     print("Hello, " + name)
 
-for i in range(5)
+for i in range(5):
     print(i)
 
-if x == 10
+x = 10
+if x == 10:
     print("x is 10")
-else
+else:
     print("x is not 10")
 
-numbers = [1, 2, 3, 4, 5
+numbers = [1, 2, 3, 4, 5]
 
-print("Done!"
+print("Done!")
